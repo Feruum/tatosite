@@ -1,0 +1,322 @@
+{
+  "source": "Generated black-and-white meme tattoo landing page",
+  "canvas": {
+    "width": 1024,
+    "height": 1536,
+    "format": "PNG"
+  },
+  "palette": {
+    "paper": "#F7F6F3",
+    "ink": "#0B0B0B",
+    "soft_ink": "#565656",
+    "line": "#D8D5D0"
+  },
+  "font_recommendations": {
+    "heading": [
+      "Anton",
+      "Bebas Neue",
+      "Oswald"
+    ],
+    "body_mono": [
+      "IBM Plex Mono",
+      "Space Mono",
+      "JetBrains Mono"
+    ],
+    "script_accent": [
+      "Great Vibes",
+      "Allura"
+    ]
+  },
+  "assets": [
+    {
+      "file": "sections/01_hero.png",
+      "box": [
+        0,
+        0,
+        1024,
+        570
+      ],
+      "transparent": false
+    },
+    {
+      "file": "sections/02_what_we_do.png",
+      "box": [
+        0,
+        570,
+        1024,
+        875
+      ],
+      "transparent": false
+    },
+    {
+      "file": "sections/03_why_us.png",
+      "box": [
+        0,
+        875,
+        1024,
+        1095
+      ],
+      "transparent": false
+    },
+    {
+      "file": "sections/04_recent_works.png",
+      "box": [
+        0,
+        1095,
+        1024,
+        1325
+      ],
+      "transparent": false
+    },
+    {
+      "file": "sections/05_footer_contact.png",
+      "box": [
+        0,
+        1325,
+        1024,
+        1536
+      ],
+      "transparent": false
+    },
+    {
+      "file": "png_transparent/logo_snow_leopard_ink.png",
+      "box": [
+        35,
+        25,
+        190,
+        110
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/hero_title_text.png",
+      "box": [
+        55,
+        115,
+        385,
+        305
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/hero_subtitle_text.png",
+      "box": [
+        63,
+        340,
+        355,
+        455
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/hero_book_button.png",
+      "box": [
+        56,
+        482,
+        285,
+        536
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/hero_snow_leopard_head.png",
+      "box": [
+        590,
+        93,
+        900,
+        350
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/hero_meme_cat_body.png",
+      "box": [
+        410,
+        300,
+        645,
+        545
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/hero_snow_leopard_sitting.png",
+      "box": [
+        730,
+        302,
+        985,
+        555
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/ornament_sun_spike.png",
+      "box": [
+        875,
+        105,
+        988,
+        236
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/samosa_cat.png",
+      "box": [
+        250,
+        595,
+        466,
+        830
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/zltxa_face.png",
+      "box": [
+        438,
+        585,
+        555,
+        830
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/beshbarmak_creature.png",
+      "box": [
+        558,
+        646,
+        730,
+        820
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/skating_snow_leopard.png",
+      "box": [
+        742,
+        585,
+        982,
+        830
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/why_original_art_spike.png",
+      "box": [
+        190,
+        898,
+        295,
+        1012
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/why_dog_cap.png",
+      "box": [
+        340,
+        888,
+        482,
+        1015
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/why_meme_punch_cat.png",
+      "box": [
+        510,
+        895,
+        655,
+        1005
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/why_hygiene_hand.png",
+      "box": [
+        694,
+        884,
+        790,
+        1010
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/why_lion_mirror.png",
+      "box": [
+        840,
+        880,
+        970,
+        1010
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/footer_leopard_hat.png",
+      "box": [
+        50,
+        1302,
+        210,
+        1510
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/footer_praying_hands.png",
+      "box": [
+        450,
+        1285,
+        607,
+        1515
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/footer_doge_speech.png",
+      "box": [
+        690,
+        1272,
+        907,
+        1505
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/sparkle_big_01.png",
+      "box": [
+        520,
+        123,
+        565,
+        166
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/sparkle_big_02.png",
+      "box": [
+        689,
+        392,
+        730,
+        436
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/sparkle_side_01.png",
+      "box": [
+        20,
+        594,
+        52,
+        638
+      ],
+      "transparent": true
+    },
+    {
+      "file": "png_transparent/sparkle_footer.png",
+      "box": [
+        622,
+        1367,
+        660,
+        1410
+      ],
+      "transparent": true
+    }
+  ]
+}

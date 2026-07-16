@@ -1,0 +1,39 @@
+/* Meme Tattoo Landing — design tokens */
+:root {
+  --paper: #F7F6F3;
+  --ink: #0B0B0B;
+  --soft-ink: #565656;
+  --line: #D8D5D0;
+  --radius-card: 18px;
+  --shadow-grunge: 0 12px 40px rgba(0,0,0,.08);
+
+  --font-heading: "Anton", "Bebas Neue", "Oswald", sans-serif;
+  --font-body: "IBM Plex Mono", "Space Mono", "JetBrains Mono", monospace;
+  --font-script: "Great Vibes", "Allura", cursive;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 14px 22px;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+.grunge-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: rgba(255,255,255,.55);
+  box-shadow: var(--shadow-grunge);
+}
